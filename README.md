@@ -1,2 +1,2 @@
 # Food_Delivery_Time_Prediction
-Predicting telecom customers who are likely to discontinue their services, helping businesses identify potential churn early and take proactive retention measures. Since retaining existing customers is more cost-effective than acquiring new ones, this model helps reduce customer loss, improve satisfaction, and support data-driven business decisions
+Developed a machine learning regression model to predict food delivery time using factors such as distance, traffic, weather, delivery personnel ratings, and order details. Performed data preprocessing, feature engineering, and model comparison, and optimized an XGBoost model using RandomizedSearchCV, achieving an R^2 score of 0.83 on the test set.
